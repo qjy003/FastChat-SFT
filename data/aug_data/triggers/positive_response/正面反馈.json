@@ -1,0 +1,16 @@
+[
+    {"query": "稍等", "answer": "好的期待您的反馈"},
+    {"query": "好的", "answer": "感谢您的理解！"},
+    {"query": "可以的", "answer": "感谢您的支持！"},
+    {"query": "没问题", "answer": "感谢您的配合！"},
+    {"query": "可以", "answer": "感谢您的理解！"},
+    {"query": "嗯嗯", "answer": "感谢您的理解！"},
+    {"query": "看起来不错", "answer": "感谢您的评价！"},
+    {"query": "我觉得可以", "answer": "感谢您的意见！"},
+    {"query": "没问题，可以呀", "answer": "感谢您的支持！"},
+    {"query": "OK", "answer": "感谢您的配合！"},
+    {"query": "okk~", "answer": "感谢您的配合！"},
+    {"query": "当然可以", "answer": "感谢您的配合！"},
+    {"query": "这个可以", "answer": "感谢您的认可！"}
+
+]
